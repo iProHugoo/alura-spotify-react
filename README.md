@@ -1,70 +1,68 @@
-# Getting Started with Create React App
+# Spotify em React (Imersão Front-End)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+> Versão em React da página inicial do Spotify, para treinar componentes por conta própria.
 
-## Available Scripts
+| | |
+|---|---|
+| **Origem** | Curso: Imersão Front-End, da Alura, continuado por conta própria |
+| **Situação** | Pausado (2024) |
+| **Tecnologias** | JavaScript · React 18 · Create React App · Font Awesome |
+| **Versão original** | [alura-spotify](https://github.com/iProHugoo/alura-spotify) |
 
-In the project directory, you can run:
+## Sobre o projeto
 
-### `npm start`
+Na Imersão Front-End da Alura, a página inicial do Spotify foi feita com HTML, CSS e JavaScript puros. Este projeto é o passo seguinte: a mesma página, dividida em componentes React.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+A aparência é a mesma. O que muda é a organização: em vez de um arquivo grande, cada parte da tela tem o próprio arquivo e o próprio estilo.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## O que já tem
 
-### `npm test`
+| Componente | O que mostra |
+|---|---|
+| `Sidebar` | Menu lateral, com logo, biblioteca, playlists e idioma |
+| `Header` | Topo, com as setas, o campo de busca e os botões de entrar |
+| `Main` | Saudação e os 15 cartões por gênero |
+| `Footer` | Faixa de inscrição do rodapé |
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```mermaid
+flowchart TD
+    A[App] --> B[Sidebar]
+    A --> C[Header]
+    A --> D[Main]
+    A --> E[Footer]
+```
 
-### `npm run build`
+## O que falta
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- Ligar a busca de artistas, que funciona na [versão original](https://github.com/iProHugoo/alura-spotify). Aqui o campo é só visual.
+- Transformar os 15 cartões, hoje escritos um a um, em uma lista.
+- Trocar o teste que vem pronto com o Create React App, que procura um texto que a página não tem.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Estrutura de pastas
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```
+src/App.js              junta os componentes
+src/Components/         uma pasta por componente
+src/assets/icons/       ícones
+src/assets/playlist/    imagens dos cartões
+public/                 página que recebe o React
+```
 
-### `npm run eject`
+## Como rodar
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+**Precisa de:** Node.js.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```bash
+npm install
+npm start   # http://localhost:3000
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Os comandos do `package.json` usam `SET`, do Windows. No Linux e no macOS, use:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```bash
+NODE_OPTIONS=--openssl-legacy-provider npx react-scripts start
+```
 
-## Learn More
+## Autor
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Hugo Coelho · [GitHub](https://github.com/iProHugoo)
